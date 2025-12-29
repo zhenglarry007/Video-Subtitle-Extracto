@@ -1,0 +1,7 @@
+{
+  "name": "SubVision AI - Video Subtitle Extractor",
+  "description": "A powerful tool to extract, OCR, and export video subtitles into SRT format using PaddleOCR and smart deduplication algorithms.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
